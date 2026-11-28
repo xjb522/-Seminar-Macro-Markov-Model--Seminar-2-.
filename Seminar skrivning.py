@@ -1,6 +1,3 @@
-from patsy.build import test__examine_factor_types
-from patsy.mgcv_cubic_splines import test_te_1smooth
-from sqlalchemy.dialects.mssql.information_schema import columns
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
