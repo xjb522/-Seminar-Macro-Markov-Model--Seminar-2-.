@@ -260,7 +260,7 @@ ax.plot(
 
 ax.plot(
     macro_growth.index,
-    macro_growth["p_smoothed_M2"],
+    macro_growth["p_smoothed"],
     label="Model 2: Switching variance"
 )
 
@@ -297,8 +297,8 @@ comparison = macro_growth[
     [
         "p_filtered",
         "p_smoothed",
-        "p_filtered_M2",
-        "p_smoothed_M2"
+        "p_filtered",
+        "p_smoothed"
     ]
 ].join(
     data[["CP_Probability", "NBER"]]
