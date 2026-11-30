@@ -37,7 +37,7 @@ data = pd.read_csv(
 
 data = data.sort_index().asfreq("MS")
 
-data = data.loc["1967-01-01":"2025-12-01"].copy()
+data = data.loc["1967-01-01":"2019-01-01"].copy()
 
 print(data.head())
 print(data.tail())
