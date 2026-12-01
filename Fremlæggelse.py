@@ -129,7 +129,7 @@ print(result_full.summary())
 
 # %% Plot 1: Macroeconomic regime identification
 
-fig, ax = plt.subplots(figsize=(14, 5))
+fig, ax = plt.subplots(figsize=(14, 7))
 
 benchmark = data.reindex(restricted.index)
 
@@ -488,12 +488,11 @@ gamma_good = (
     / good["RV"].sum()
 )
 
-ax.axhline(
-    gamma_good,
-    color="steelblue",
-    linestyle="--",
-    label="Realized gamma in good regimes"
-)
+#ax.axhline(
+ ##  color="steelblue",
+   # linestyle="--",
+    #label="Realized gamma in good regimes"
+#)
 
 ax.set_title("Realized Price of Market Risk Across Recessions")
 ax.set_ylabel("Realized Gamma")
